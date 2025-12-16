@@ -1,0 +1,123 @@
+section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.child {
+    width: 90%;
+    display: flex;
+}
+
+img,
+.right {
+    width: 50%;
+}
+
+.right {
+    animation: fadeInUp 2.5s;
+}
+
+.subbmit {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-form {
+    width: 90%;
+    display: grid;
+    height: 60vh;
+    grid-template-areas:
+        '. . . . . . . '
+        'ert ert ert . ori ori ori'
+        '. . . . . . . '
+        'sam sam sam . otx otx otx'
+        '. . . . . . . '
+        'xut xut xut xut xut xut xut'
+        '. . . . . . . '
+        'eqv eqv eqv eqv eqv eqv eqv';
+
+}
+
+.boxi {
+    display: flex;
+    flex-direction: column;
+    grid-area: ert;
+}
+
+.boxi2 {
+    display: flex;
+    flex-direction: column;
+    grid-area: ori;
+}
+
+.boxi3 {
+    display: flex;
+    flex-direction: column;
+    grid-area: sam;
+}
+
+.boxi4 {
+    display: flex;
+    flex-direction: column;
+    grid-area: otx;
+}
+
+.boxi5 {
+    display: flex;
+    flex-direction: column;
+    grid-area: xut;
+}
+
+.contact-form input {
+    width: 200px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    height: 50px;
+}
+
+.contact-form button {
+    background: #F5A623;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 18px;
+    grid-area: eqv;
+}
+
+.contact-form button:hover {
+    background: #E18E18;
+}
+
+@media screen and (max-width: 900px) {
+    .child {
+        flex-direction: column;
+    }
+
+    img,
+    .right {
+        width: 100%;
+    }
+
+    .right {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact,
+    .subbmit {
+        width: 100%;
+    }
+
+    .contact-form {
+        display: flex;
+        flex-direction: column;
+    }
+}

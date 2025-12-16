@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+html {
+    background-color: #fff4e9;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #fff4e9;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    width: 145px;
+}
+
+ul {
+    display: flex;
+}
+
+nav a {
+    margin-left: 25px;
+    font-weight: 600;
+    color: #844e12;
+    width: 40px;
+    height: 40px;
+}
+
+nav a:hover {
+    color: #F5A623;
+}
+
+.lineburger {
+    width: 40px;
+    height: 4px;
+    background-color: black;
+
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    display: none;
+    position: fixed;
+    z-index: 100;
+    top: 10px;
+    right: 10px;
+}
+
+input {
+    border: none;
+}
+
+#check {
+    display: none;
+}
+
+.burgr {
+    color: #844e12;
+    margin-left: 10px;
+}
+
+.cart {
+    display: flex;
+    width: 90%;
+}
+
+.em {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart p {
+    padding: 7px;
+}
+
+.lineup {
+    width: 90%;
+    height: 1px;
+    background-color: #422504;
+}
+
+.him {
+    display: none;
+}
+
+#check:checked~.him {
+    display: flex;
+    position: fixed;
+    width: 100%;
+    top: 70px;
+    left: 0;
+    background-color: #f5e9ff00;
+    justify-content: end;
+}
+
+.hi {
+    border: 3px #fcc17f solid;
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fab362;
+    width: 35%;
+    height: 100vh;
+    color: #422504;
+}
+
+#chek:checked~.him {
+    flex-direction: column;
+}
+
+#chek {
+    display: none;
+}
+
+#chek:checked~nav {
+    display: flex;
+    position: fixed;
+    width: 100%;
+    height: 70vh;
+    top: 70px;
+    left: 0;
+    background-color: white;
+}
+
+#chek:checked~nav ul {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+}
+
+#chek:checked+label .burger .lineburger:nth-child(2) {
+    display: none;
+}
+
+#chek:checked+label .burger .lineburger:nth-child(1) {
+    transform: rotate(45deg) translate(7px);
+    transition: 0.5s;
+}
+
+#chek:checked+label .burger .lineburger:nth-child(3) {
+    transform: rotate(-45deg) translate(5px);
+    transition: 0.5s;
+}
+
+.information {
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.inf1 {
+    color: #844e12;
+    font-size: 20px;
+    width: 24%;
+}
+
+.inf {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: #844e12;
+    font-weight: 700;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    nav {
+        display: none;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .inf1 {
+        width: 100%;
+    }
+
+    .information {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .inf {
+        width: 100%;
+    }
+}

@@ -1,0 +1,54 @@
+@mixin flex {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+$color: rgba(220, 43, 43, 0.712);
+
+.parent {
+    width: 100%;
+    @include flex();
+    height: 70vh;
+
+    .child {
+        width: 75%;
+        animation: fadeInUp 2.5s;
+        @include flex();
+        gap: 40px;
+
+        h1 {
+            font-size: 80px;
+            color: $color;
+        }
+
+        p {
+            color: $color;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: yellow;
+            color: #844e12;
+            border-radius: 24px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #844e12;
+            color: white;
+        }
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
